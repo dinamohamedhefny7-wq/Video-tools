@@ -50,7 +50,6 @@
 | awesome-claude-video-skills | https://github.com/zhuyansen/awesome-claude-video-skills |
 | AIEV | https://github.com/notivn/AIEV |
 | ae-motion | https://github.com/dha-aa/ae-motion |
-| ae-motion-compiler | https://github.com/Volumetenrectify/ae-motion-compiler |
 | claude-remotion-skill | https://github.com/haidrrrry/claude-remotion-skill |
 | motion-graphics-skills | https://github.com/charlie947/motion-graphics-skills |
 | motion-skill | https://github.com/derek-zhuolin/motion-skill |
